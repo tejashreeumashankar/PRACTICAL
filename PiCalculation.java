@@ -1,9 +1,9 @@
 import java.util.Scanner;
 
-class PiCalculator {
+class PiCalculation {
     private double pi;
 
-    public PiCalculator(int terms) {
+    public PiCalculation(int terms) {
         double approx = 0.0;
         for (int i = 0; i < terms; i++) {
             approx += (i % 2 == 0 ? 1.0 : -1.0) * (4.0 / (2 * i + 1));
@@ -31,7 +31,7 @@ public class Main {
         System.out.print("Enter the number of terms for Pi approximation: ");
         int terms = sc.nextInt();
 
-        PiCalculator obj = new PiCalculator(terms);
+        PiCalculation obj = new PiCalculation(terms);
 
         System.out.println("\nPublic Method - Displaying Result:");
         obj.displayPi();
